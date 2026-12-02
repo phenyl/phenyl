@@ -20,19 +20,18 @@ Please check [Issue tracker](https://github.com/phenyl-js/phenyl/issues) first t
 git clone https://github.com/your-username/phenyl.git
 ```
 
-### Setting up Node.js version management with asdf
-We highly recommend you to use [asdf](https://asdf-vm.com/) to manage node versions.
-To install asdf, please refer to the [asdf installation guide](https://asdf-vm.com/guide/getting-started.html).
+### Setting up Node.js version management with mise
+We highly recommend you to use [mise](https://mise.jdx.dev/) to manage node versions.
+To install mise, please refer to the [mise getting started guide](https://mise.jdx.dev/getting-started.html).
 
-After installing asdf, please install the following plugins.
+After installing mise, run the following commands at the repository root to trust its configuration and install the tools.
 ```bash
-asdf plugin-add nodejs
-asdf plugin-add yarn
-asdf install
+mise trust
+mise install
 ```
 
 > [!NOTE]
-> If you cannot install asdf to your environment, please ensure you use the same versions specified in `.tool-versions`.
+> If you cannot install mise to your environment, please ensure you use the same versions specified in `.mise.toml`.
 
 ### Install the dependencies
 ```bash
