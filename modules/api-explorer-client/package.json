@@ -15,7 +15,7 @@
     "README.md"
   ],
   "scripts": {
-    "build": "SKIP_PREFLIGHT_CHECK=true react-scripts build && node scripts/prepare-assets.js",
+    "build": "SKIP_PREFLIGHT_CHECK=true NODE_OPTIONS=--openssl-legacy-provider react-scripts build && node scripts/prepare-assets.js",
     "eject": "react-scripts eject",
     "start": "react-scripts start",
     "type-check": "upbin tsc --noEmit"
